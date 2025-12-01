@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>UPSC Coaching – WhatsApp Lead Page</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      background: url('https://images.unsplash.com/photo-1596496051507-8f7f75a1f7e7?auto=format&fit=crop&w=1350&q=80') no-repeat center center/cover;
+    }
+
+    .overlay {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-color: orange;
+      opacity: 0.7;
+      z-index: 1;
+    }
+
+    .container {
+      position: relative;
+      z-index: 2;
+      background: yellow;
+      padding: 25px 20px;
+      width: 92%;
+      max-width: 480px;
+      border-radius: 15px;
+      box-shadow: 0 6px 25px rgba(255,0,0,0.2);
+      text-align: center;
+    }
+
+    .logo {
+      width: 100%;
+      height: auto;
+      margin-top: -30px;
+    }
+
+    h1 {
+      font-size: 24px;
+      color: black;
+      margin-bottom: 12px;
+    }
+    p {
+      font-size: 16px;
+      color: black;
+      line-height: 1.5;
+      margin-bottom: 20px;
+    }
+
+    .countdown {
+      font-size: 18px;
+      font-weight: bold;
+      color: black;
+      margin-bottom: 15px;
+    }
+
+    .cta-btn {
+      background-color: #25A75A;
+      color: white;
+      padding: 15px 0;
+      font-size: 18px;
+      width: 70%;
+      margin: 0 auto;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+      text-decoration: none;
+      display: block;
+    }
+
+    .cta-btn:hover {
+      background-color: #1E8C4F;
+    }
+
+    .footer {
+      margin-top: 20px;
+      padding: 15px;
+      color: white;
+      background: red;
+      border-radius: 15px;
+    }
+
+    .footer h2 {
+      margin: 0;
+      font-size: 18px;
+      color: white;
+    }
+
+    .phone {
+      margin-top: 10px;
+      font-size: 22px;
+      color: black;
+      font-weight: bold;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="overlay"></div>
+
+  <div class="container">
+
+      <img src="https://i.ibb.co/xq1sLzbc/Logo-Anurag-Bachan.png" class="logo" />
+
+    <h1>Join Our UPSC Prep Community</h1>
+
+    <p>
+      Get FREE PDFs, Daily Current Affairs, PYQs, and Demo Classes directly on WhatsApp.<br><br>
+      Start your UPSC journey with expert guidance and premium-quality study material crafted for serious aspirants.
+    </p>
+
+    <div class="countdown" id="countdown">Offer ends in: 24:00:00</div>
+
+    <a class="cta-btn" href="https://wa.me/918699010909?text=UPSC%20START" target="_blank">
+      Join on WhatsApp
+    </a>
+
+    <div class="footer">
+      <h2>SCO 205-206-207, Sector 36-D, Chandigarh</h2>
+    </div>
+
+    <p class="phone">📞 84270-09141, 86990-10909</p>
+
+  </div>
+
+  <script>
+    function startCountdown(duration, display) {
+      let timer = duration, hours, minutes, seconds;
+      setInterval(function () {
+        hours = String(parseInt(timer / 3600, 10)).padStart(2, '0');
+        minutes = String(parseInt((timer % 3600) / 60, 10)).padStart(2, '0');
+        seconds = String(timer % 60, 10).padStart(2, '0');
+
+        display.textContent = `Offer ends in: ${hours}:${minutes}:${seconds}`;
+
+        if (--timer < 0) timer = 0;
+      }, 1000);
+    }
+
+    window.onload = function () {
+      let countdownTime = 24 * 60 * 60;
+      let display = document.getElementById('countdown');
+      startCountdown(countdownTime, display);
+    };
+  </script>
+
+</body>
+</html>
